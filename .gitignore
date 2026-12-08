@@ -1,0 +1,23 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Uncomment below if you don't want to push raw CSV datasets
+*.csv
+# Saved models & raw datasets
+*.pkl
+*.joblib
+datasets/
